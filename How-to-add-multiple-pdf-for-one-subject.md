@@ -1,6 +1,6 @@
 ## Prerequisites
 
-You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes)
+You need to read the [basis on adding new notes](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-new-notes)
 
 <br>
 
@@ -13,7 +13,7 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
    - Utilize the "_Add file_" button within the Github GUI.
    - Employ the clone-add-push workflow on your local machine.
 
-3. Navigate to the file named **"_index.md"** within the folder. Proceed to make modifications following the guidance provided from step 3 onwards in the [main wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
+3. Navigate to the file named **"_index.md"** within the folder. Proceed to make modifications following the guidance provided from step 3 onwards in the [main wiki page](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
 
 4. In the section of the **"_index.md"** file where you intend to include a link to the newly created folder, use Markdown code resembling the example below:
 
