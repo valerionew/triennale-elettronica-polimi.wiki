@@ -1,0 +1,1 @@
+Our [contributors](https://valerionew.github.io/triennale-elettronica-polimi/contribute/#list-of-contributors-in-chronological-order)
