@@ -21,9 +21,10 @@ _There's a trade-off between harnessing the full power of Hugo and maintaining s
 ## Structure of the repo
 This repository contains files that will be displayed on the [web page](https://valerionew.github.io/triennale-elettronica-polimi/). Contributors should navigate to the folder corresponding to the subject for which they have notes and then add their notes there. Once the changes are approved by the maintainers, the web page will be automatically updated and built.
 
-Inside the **"[static](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/static)"** directory, you will discover a hierarchical structure of folders, one for each year. Within these year folders, you'll find additional folders dedicated to individual subjects (only those with available notes). If your subject does not exist, you have to create a new folder on Github (see below).
+Inside the **"[static](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/static)"** directory, you will discover a hierarchical structure of folders, one for each year. Within these "year folders", you'll find additional folders dedicated to individual subjects (only those with available notes). If your subject does not exist, you have to create a new folder on Github (see below).
+This is where you should place your notes. 
 
-This is where you should place your notes.
+**NOTE**: keep in mind that GitHub won't accept files of unlimited size; the limit is 100 MB per file in a commit. This means you can add multiple files, but each one must be under the 100 MB limit. If, for instance, your file is a PDF generated from handwritten notes, you may find that its size exceeds this limit. If you can't compress it to meet the size requirement, you won't be able to add it to GitHub. In such cases, consider storing the file in a shared cloud folder (Google Drive, OneDrive, Dropbox, etc.) and then provide a link to it on the webpage (as explained below).
 
 <br>
 
@@ -55,6 +56,8 @@ To contribute to the collection, you have two options:
 
 The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
+Obviously if you are a pro user, this changes can be made on your local machine too.
+
 1. Create a fork of the project. This action will generate your individual copy of this repository, which you can then make modifications to:
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/fork.png|alt=fork]]
@@ -80,13 +83,17 @@ The process involves creating a **fork** of this repository, which results in yo
    ```
    ### Chemistry (only if does not exist)
 
-   * Notes by _Mario Rossi_ - [Download](1/Chemistry/rossi-chemistry.pdf)
+   *   Course notes by _Mario Rossi_ - [Download](1/Chemistry/rossi-chemistry.pdf)
    ```
    Or:
    ```
    ### Chemistry (only if does not exist)
 
-   * Formulary by _Mario Rossi_ - [Direct Link](https://external-link.com/resource) - [Mirror](1/Chemistry/formulary.pdf]) **(\*)**
+   *   Formulary by _Mario Rossi_ - [Direct Link](https://external-link.com/resource) - [Mirror](1/Chemistry/formulary.pdf]) **(\*)**
+
+   <!-- or -->
+
+   *   Course notes by _Mario Rossi_ - [Folder](https://external-link.com/resource_cloud_folder) **(\*)**
    ```
 
    - **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will take care of that, you have to write only the relative path from the "static" folder !**  
@@ -144,12 +151,12 @@ See [here](https://github.com/valerionew/triennale-elettronica-polimi/pull/34) f
 
 Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/.github/workflows) folder. Presently, there is a configuration file named [_hugo.yaml_](https://github.com/valerionew/triennale-elettronica-polimi/blob/master/.github/workflows/hugo.yaml), which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/) (it will take 15/20 minutes). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/). 
 
-The website is also hosted on [Netlify](https://www.netlify.com/) because, as its size continues to increase, hosting it on Github Pages will become inevitable due to the [limitations](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages) imposed.
+The website is also hosted on [Netlify](https://www.netlify.com/) because, as its size continues to increase, hosting it on Github Pages will become impossible due to the [limitations](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages) imposed.
 
 In this way we have a static website freely hosted on Github, available at this [link](https://valerionew.github.io/triennale-elettronica-polimi/) (and mirrored [here](https://triennale-elettronica-polimi.netlify.app/) on Netlify).
 
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
 
-Finally, the **"[public](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/public)"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
+Finally, the **"[public](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/public)"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page. You won't find a copy of the static folder in the public folder, which is automatically generated by Hugo after the build process, in order to save space. A [.gitignore](https://github.com/valerionew/triennale-elettronica-polimi/blob/master/.gitignore) file is included for this purpose.
 
 <br>
