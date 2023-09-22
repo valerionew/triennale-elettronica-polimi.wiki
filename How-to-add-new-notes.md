@@ -108,7 +108,7 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/example.png|alt=example]]  
 
-4. Once you've completed the process of incorporating changes, it's time to initiate a **pull request**. This action informs me that your additions are ready for review, facilitating their integration into the page. Proceed by opening the main repository and start a pull request. 
+4. Once you've completed the process of incorporating changes, it's time to initiate a **pull request**. This action informs me that your additions are ready for review, facilitating their integration into the page. So, on the main page of your forked repository, you will find a section where GitHub asks you to either **contribute** or **sync** your fork. Clicking on 'Contribute' will allow you to open a pull request: 
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/pull-request.png|alt=pull]]  
 
