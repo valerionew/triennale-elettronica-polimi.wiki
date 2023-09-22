@@ -62,6 +62,8 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/fork.png|alt=fork]]
 
+   From now we work on your fork repo.
+
 2. If you have files to include, add them via the **button** (as in the image below) on the GUI or employ the **drag-and-drop** method: navigate to the subfolder related to the course and drag the files into the **"static/FOLDERNAME"** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/static.png|alt=static]]  
