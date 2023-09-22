@@ -73,7 +73,7 @@ Obviously if you are a pro user, this changes can be made on your local machine 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/upload-commit.png|alt=commit]]
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the 
-   **"_index.md"** file located in the **"[content](https://github.com/TIT8/polimi-elettronica/tree/master/content)"** folder. You can either use [github.dev](https://github.dev/TIT8/polimi-elettronica) or open the file and clicking on the edit icon.
+   **"_index.md"** file located in the **"[content](https://github.com/TIT8/polimi-elettronica/tree/master/content)"** folder. You can either use [github.dev](https://github.dev/valerionew/triennale-elettronica-polimi) or open the file and clicking on the edit icon.
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/content.png|alt=content]]  
 
