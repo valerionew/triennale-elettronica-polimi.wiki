@@ -12,7 +12,7 @@ You need to read the [basis on adding new notes](https://github.com/valerionew/t
    - Utilize drag-and-drop functionality.
    - Utilize the "_Add file_" button within the Github GUI.
    - Employ the clone-add-push workflow on your local machine.
-   - Look [Here](https://github.com/orgs/community/discussions/22534) to know how to create folder where to add other files on Github.
+   - Look [Here](https://github.com/orgs/community/discussions/22534) to know how to create folder where to add other files from Github.
 
 3. Navigate to the file named **"_index.md"** within the folder. Proceed to make modifications following the guidance provided from step 3 onwards in the [main wiki page](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
 
