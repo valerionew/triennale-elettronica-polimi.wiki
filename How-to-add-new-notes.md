@@ -100,7 +100,7 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
    - **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will take care of that, you have to write only the relative path from the "static" folder !**  
 
-   - If you're linking to an external resource, remember to include the asterisk that identifies such resources: **(\*)** (`{{< asterisk >}}` in the markdown file).
+   - If you're linking to an external resource, remember to include the asterisk that identifies such resources: &nbsp; **(\*)** &nbsp; (`{{< asterisk >}}` in the markdown file).
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
 
    - If the subject you are contributing notes for does not currently exist, please ensure to include its name in the table of contents located at the beginning of the **"_index.md"** file. You can follow the instructions provided [here](https://www.markdownguide.org/extended-syntax/#linking-to-heading-ids) for linking to heading IDs. Alternatively, if you omit this step, the maintainers will take care of adding the information on your behalf. \
