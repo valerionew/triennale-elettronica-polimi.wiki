@@ -33,12 +33,14 @@ Within this repository, you'll encounter two categories of resources:
 - Files
 - External content (links)
 
-Files encompass items such as notes, forms, and diagrams. They are usually included as files when the author hasn't already made them accessible on the internet through their personal platform. 
+&rarr; Files encompass items such as notes, forms, and diagrams. They are usually included as files when the author hasn't already made them accessible on the internet through their personal platform. 
 
-Conversely, external content pertains to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes inaccessible. 
+&rarr; Conversely, external content pertains to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes inaccessible. 
 **While prioritizing the original source as the primary link is recommended, it's advisable to keep files as mirrors.**
 
 All files in this collection need to be released under open licenses. The repository's default license is [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which is applicable unless stated otherwise, except for mirror files.
+
+Do you have **multiple files**? If you can zip all of them in one compressed folder, it's like one file (with `.zip` extension), so continue down below for instructions, otherwise if you want to keep them separate (like multiple `pdf`s), see [these instructions](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-multiple-pdf-for-one-subject).
 
 <br>
 
