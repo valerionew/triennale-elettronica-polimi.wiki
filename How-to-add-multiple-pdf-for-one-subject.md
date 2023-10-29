@@ -26,7 +26,9 @@ You need to read the [basis on adding new notes](https://github.com/valerionew/t
    
     Replace YEAR, SUBJECT, and YOUR_FOLDER with the appropriate values pertaining to your contribution.
 
-    ❗ **NOTE: If the subject folder does not exist already, please create it as well as the `### Subject_name` in the Markdown code** before proceeding (not all subjects have associated notes, unfortunately).
+    ❗ **NOTE: If the subject folder does not exist already, please create it as well as the `### Subject_name` in the Markdown code** before proceeding (not all subjects have associated notes, unfortunately).  
+
+    ❗ **WARNING: If the notes are on the Github repo of this website, you don't have to treat the link ".../tree/master/static/..." as an external link, so do not put `{{< asterisk >}}` or anything like that (`**(\*)**`)**.
 
 5. After making the necessary changes, commit and push them to your fork's branch. Subsequently, initiate a pull request to merge these changes into the main repository. If desired, you can also [test your modifications](https://github.com/valerionew/triennale-elettronica-polimi/wiki/Testing-changes).
 
