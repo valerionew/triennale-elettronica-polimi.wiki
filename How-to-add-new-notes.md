@@ -72,7 +72,7 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/add.png|alt=add]]  
 
-   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
+   ❗ **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
 
    [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/upload-commit.png|alt=commit]]
 
@@ -100,7 +100,7 @@ Obviously if you are a pro user, this changes can be made on your local machine 
    *   Course notes by _Mario Rossi_ - [Folder](https://external-link.com/resource_cloud_folder) {{< asterisk >}}
    ```
 
-   - **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will take care of that, you have to write only the relative path from the "static" folder !**  
+   ❗ **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will take care of that, you have to write only the relative path from the "static" folder !**  
 
    - If you're linking to an external resource, remember to include the asterisk that identifies such resources: &nbsp; **(\*)** &nbsp; (`{{< asterisk >}}` in the markdown file).
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
