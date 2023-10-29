@@ -38,7 +38,7 @@ You need to read the [basis on adding new notes](https://github.com/valerionew/t
 
 Illustrative example of Markdown code of [this set of notes](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/static/1/Informatica/TemiDEsameRisolti):
 
-![Screenshot (27)](https://github.com/valerionew/triennale-elettronica-polimi/assets/68781644/aef0209b-7445-4e63-a158-ea9c39b27b22)
+[[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/multiple_notes.png|alt=multiple_notes]]
 
 <br>
 
