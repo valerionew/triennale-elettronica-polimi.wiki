@@ -125,6 +125,8 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
 6. **However, if my notes for a single subject are contained within multiple PDF files, how can I upload and display all of them on the website? In this scenario, please refer to this [section of the wiki](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-multiple-pdf-for-one-subject)**.
 
+<br>
+
 Please see the [Common issues](https://github.com/valerionew/triennale-elettronica-polimi/wiki/Common-issues) section if you encounter problems.
 
 <br>
