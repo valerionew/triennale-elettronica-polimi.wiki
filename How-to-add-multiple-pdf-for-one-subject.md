@@ -34,6 +34,10 @@ You need to read the [basis on adding new notes](https://github.com/valerionew/t
 
 <br>
 
+Please see the [Common issues](https://github.com/valerionew/triennale-elettronica-polimi/wiki/Common-issues) section if you encounter problems.
+
+<br>
+
 ### Example
 
 Illustrative example of Markdown code of [this set of notes](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/static/1/Informatica/TemiDEsameRisolti):
