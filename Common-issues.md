@@ -1,1 +1,13 @@
-## What if my pull request get rejected?
+## What if my pull request gets rejected?
+
+Sometimes, new contributors may encounter challenges in the process, especially after committing changes to their local repository and then facing difficulties in creating a pull request. This often occurs due to the inclusion of large files, such as notes taken on a tablet.
+
+In such cases, the Github website restricts the size of uploaded documents (dragged and dropped) to 25 MB. 
+
+## The solution in short
+
+The only solution is to download the folder to your local machine and then proceed to create the pull request using [Github CLI](https://cli.github.com/). Additionally, you will need [Git](https://git-scm.com/) or [Github Desktop](https://desktop.github.com/) to commit your local modifications. After modifying the folder, you must push the changes to the origin, which involves creating a pull request. This can be accomplished via [gh-pr](https://cli.github.com/manual/gh_pr) from the command line.
+
+## The solution in details
+
+WIP...
