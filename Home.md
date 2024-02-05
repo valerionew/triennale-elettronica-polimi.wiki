@@ -6,3 +6,5 @@
 ### [How to add multiple pdf for one subject](https://github.com/valerionew/triennale-elettronica-polimi/wiki/How-to-add-multiple-pdf-for-one-subject)
 
 ### [Testing changes](https://github.com/valerionew/triennale-elettronica-polimi/wiki/Testing-changes)
+
+### [Common issues](https://github.com/valerionew/triennale-elettronica-polimi/wiki/Common-issues)
