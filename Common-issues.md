@@ -4,10 +4,8 @@ Sometimes, new contributors may encounter challenges in the process, especially 
 
 In such cases, the Github website restricts the size of uploaded documents (dragged and dropped) to 25 MB. 
 
-## The solution in short
+## The possible solutions
 
-The only solution is to download the folder to your local machine and then proceed to create the pull request using [Github CLI](https://cli.github.com/). Additionally, you will need [Git](https://git-scm.com/) or [Github Desktop](https://desktop.github.com/) to commit your local modifications. After modifying the folder, you must push the changes to the origin, which involves creating a pull request. This can be accomplished via [gh-pr](https://cli.github.com/manual/gh_pr) from the command line.
+1. The first solution is to split the notes in defferent chuncks which occupy less space with [PDFsam](https://pdfsam.org/)
 
-## The solution in details
-
-WIP...
+2. The second solution is to download the folder to your local machine and then proceed to create the pull request using [Github CLI](https://cli.github.com/). Additionally, you will need [Git](https://git-scm.com/) or [Github Desktop](https://desktop.github.com/) to commit your local modifications. After modifying the folder, you must push the changes to the origin, which involves creating a pull request. This can be accomplished via [gh-pr](https://cli.github.com/manual/gh_pr) from the command line.
