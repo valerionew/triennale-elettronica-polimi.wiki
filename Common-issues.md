@@ -10,4 +10,4 @@ In such cases, the Github website restricts the size of uploaded documents (drag
 
 2. The second solution is to download the folder to your local machine and then proceed to create the pull request using [Github CLI](https://cli.github.com/). Additionally, you will need [Git](https://git-scm.com/) or [Github Desktop](https://desktop.github.com/) to commit your local modifications. After modifying the folder, you must push the changes to the origin, which involves creating a pull request. This can be accomplished via [gh-pr](https://cli.github.com/manual/gh_pr) from the command line.
 
-3. [Send us](https://docs.google.com/forms/d/e/1FAIpQLSfXDekNQoiSoKHrhhTwierImnB-j7miit-LFZIWr0wCGGVYlg/viewform) and we will figure out together.
+3. [Send us](https://docs.google.com/forms/d/e/1FAIpQLSfXDekNQoiSoKHrhhTwierImnB-j7miit-LFZIWr0wCGGVYlg/viewform) the files and we will figure out together.
