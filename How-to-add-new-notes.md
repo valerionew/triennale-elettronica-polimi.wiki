@@ -8,6 +8,12 @@ In this wiki, you'll discover the instructions for contributing to this project.
 
 <br>
 
+## TL;DR
+
+If you find the wiki poorly written, don't have enough time to learn the process, or feel overwhelmed by it, you can send the files directly to us [here](https://triennale-elettronica-polimi.netlify.app/contact/#send-us-directly-your-files-open_file_folder) (with max 5GB as size limits, but please try to keep them smaller than the maximum limit).
+
+<br>
+
 ## Description
 
 For those unfamiliar with Hugo, all the files in the [content](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/content) folder will be translated by Hugo into a unique [index.html](https://github.com/valerionew/triennale-elettronica-polimi/blob/master/public/index.html) file within the [public](https://github.com/valerionew/triennale-elettronica-polimi/tree/master/public) folder, serving as the webpage.
