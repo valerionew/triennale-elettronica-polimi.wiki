@@ -80,7 +80,10 @@ Obviously if you are a pro user, this changes can be made on your local machine 
 
    ❗ **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
 
-   [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/upload-commit.png|alt=commit]]
+   [[https://github.com/valerionew/triennale-elettronica-polimi/blob/master/wiki-media/upload-commit.png|alt=commit]]  
+
+    ❗***WARNING: THERE IS A NEW LIMIT OF 25MB GIVEN BY THE GITHUB WEBSITE.*** So, if your notes are bigger than this limit, you have to add your notes and change the markdown files (as described below) on a local fork on your PC, not on the website. The procedure is the same as described in this wiki, but you'll need [Git](https://git-scm.com/) installed on your PC in order to clone the repo, make changes and push them online in a pull request.   
+➡️ &nbsp; **Look [here](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) for help. For a GUI alternative to command line Git, you can use [Github Desktop](https://github.com/apps/desktop)**.      
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the 
    **"_index.md"** file located in the **"[content](https://github.com/TIT8/polimi-elettronica/tree/master/content)"** folder. You can either use [github.dev](https://github.dev/valerionew/triennale-elettronica-polimi) or open the file and clicking on the edit icon.
