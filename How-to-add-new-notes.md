@@ -12,6 +12,8 @@ In this wiki, you'll discover the instructions for contributing to this project.
 
 If you find the wiki poorly written, don't have enough time to learn the process, or feel overwhelmed by it, you can send the files directly to us [here](https://triennale-elettronica-polimi.netlify.app/contact/#send-us-directly-your-files-open_file_folder) (with max 5GB as size limits, but please try to keep them smaller than the maximum limit).
 
+Feel free to use the [PDF compression tool](https://triennale-elettronica-polimi.netlify.app/contact/#compress-your-pdf) to reduce the size of your PDFs without loosing the quality.
+
 <br>
 
 ## Description
